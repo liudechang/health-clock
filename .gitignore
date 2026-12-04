@@ -1,0 +1,10 @@
+bin/
+obj/
+dist/
+artifacts/
+certs/
+.vs/
+*.user
+*.pfx
+*.p12
+*.log
