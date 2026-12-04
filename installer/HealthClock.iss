@@ -1,4 +1,4 @@
-#define MyAppName "健康呵护闹钟"
+﻿#define MyAppName "健康呵护闹钟"
 #ifndef MyAppVersion
   #define MyAppVersion "1.0.0"
 #endif
