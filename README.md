@@ -25,8 +25,8 @@
 
 | 文件 | 说明 |
 |---|---|
-| `HealthClock-Setup-1.0.0.exe` | 标准安装包，安装到当前用户目录并创建开始菜单快捷方式 |
-| `HealthClock-1.0.0-portable.zip` | 便携包，解压后直接运行 `HealthClock.exe` |
+| `HealthClock-Setup-1.0.1.exe` | 标准安装包，安装到当前用户目录并创建开始菜单快捷方式 |
+| `HealthClock-1.0.1-portable.zip` | 便携包，解压后直接运行 `HealthClock.exe` |
 | `HealthClock-CodeSigning.cer` | 自签名代码签名证书，用于校验发布者 |
 | `SHA256SUMS.txt` | 安装包与便携包的 SHA256 校验值 |
 
@@ -43,7 +43,7 @@ certutil -addstore root .\HealthClock-CodeSigning.cer
 安装前建议先用 `SHA256SUMS.txt` 校验文件完整性：
 
 ```powershell
-Get-FileHash .\HealthClock-Setup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\HealthClock-Setup-1.0.1.exe -Algorithm SHA256
 ```
 
 ## 使用
